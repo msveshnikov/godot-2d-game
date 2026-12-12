@@ -7,7 +7,7 @@
 **A pixel-art 2D platformer made in Godot 4. Play it in your browser, on Android or on desktop.**
 
 [![Play Now](https://img.shields.io/badge/PLAY_NOW-Free_in_Browser-ff4f81?style=for-the-badge)](https://maxims.top/snacks/)
-[![Godot](https://img.shields.io/badge/Godot-4.7-478cbf?style=for-the-badge&logo=godotengine&logoColor=white)](https://godotengine.org/)
+[![Godot](https://img.shields.io/badge/Godot-4.8-478cbf?style=for-the-badge&logo=godotengine&logoColor=white)](https://godotengine.org/)
 ![Genre](https://img.shields.io/badge/Genre-2D_Platformer-9b5de5?style=for-the-badge)
 ![Platforms](https://img.shields.io/badge/Platforms-Web_%7C_Android_%7C_Desktop-20a88b?style=for-the-badge)
 
@@ -111,7 +111,7 @@ The full list lives at the top of [`scripts/level_map.gd`](scripts/level_map.gd)
 
 ## 🛠️ Run Locally
 
-1. Install [Godot 4.7](https://godotengine.org/) or newer.
+1. Install [Godot 4.8](https://godotengine.org/) or newer.
 2. Clone this repository:
 
    ```bash
@@ -155,6 +155,27 @@ For **itch.io**, ZIP the *contents* of `build/web/`, upload as an HTML game, and
 
 The repository includes an Android export preset (arm64). Configure the Android SDK and signing settings in Godot, then use **Project → Export → Android**. The project includes Android release configuration; this does not imply that the game is already published on Google Play.
 
+The preset uses a Gradle build and exports an `.aab` for Google Play. The Gradle template in `android/build` must match the Godot version: after upgrading Godot, reinstall it (**Project → Install Android Build Template**). Godot 4.8 changed its layout (`GodotApp.java` and `res/` moved under `android/build/dataLib/`).
+
+</details>
+
+<details>
+<summary><b>🪟 Windows export and deploy</b></summary>
+
+`Windows Desktop` exports a single `.exe` with the game data embedded:
+
+```bash
+godot --headless --export-release "Windows Desktop" build/windows/KnightOfTheSnackRealm.exe
+```
+
+The live builds sit at https://maxims.top/snacks/ (web), `/snacks/KnightOfTheSnackRealm.apk` and `/snacks/KnightOfTheSnackRealm.exe`:
+
+```bash
+scp build/web/* build/android/KnightOfTheSnackRealm.apk build/windows/KnightOfTheSnackRealm.exe ubuntu@severance.lol:/var/www/maxims/snacks/
+```
+
+The APK on the site is a release build, arm64 only, with `gradle_build/export_format=0` and `compress_native_libraries=true` set just for that export (~31 MB).
+
 </details>
 
 ## 📁 Project Structure
@@ -168,7 +189,7 @@ scripts/             Gameplay logic (level_map.gd is the ASCII level builder)
 tools/               make_sprites.py, the pixel-art hero generator
 docs/                Images used in this README
 project.godot        Godot project settings
-export_presets.cfg   Web and Android export configuration
+export_presets.cfg   Web, Android and Windows export configuration
 ```
 
 ## ❤️ Credits

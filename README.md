@@ -6,12 +6,12 @@
 
 **A pixel-art 2D platformer made in Godot 4. Play it in your browser, on Android or on desktop.**
 
-[![Play Now](https://img.shields.io/badge/PLAY_NOW-Free_in_Browser-ff4f81?style=for-the-badge)](https://severance.lol/1/)
+[![Play Now](https://img.shields.io/badge/PLAY_NOW-Free_in_Browser-ff4f81?style=for-the-badge)](https://maxims.top/snacks/)
 [![Godot](https://img.shields.io/badge/Godot-4.7-478cbf?style=for-the-badge&logo=godotengine&logoColor=white)](https://godotengine.org/)
 ![Genre](https://img.shields.io/badge/Genre-2D_Platformer-9b5de5?style=for-the-badge)
 ![Platforms](https://img.shields.io/badge/Platforms-Web_%7C_Android_%7C_Desktop-20a88b?style=for-the-badge)
 
-**[🎮 Play Online](https://severance.lol/1/) · [🗺️ Levels](#levels) · [🕹️ Controls](#controls) · [🧱 Level Editor](#level-editor) · [🛠️ Run Locally](#run-locally)**
+**[🎮 Play Online](https://maxims.top/snacks/) · [🗺️ Levels](#levels) · [🕹️ Controls](#controls) · [🧱 Level Editor](#level-editor) · [🛠️ Run Locally](#run-locally)**
 
 ![Knight of the Snack Realm gameplay screenshot](image.png)
 
@@ -34,7 +34,7 @@
 - 🎯 **Jumping that feels good**: variable jump height, coyote time and jump buffering
 - 📱 **Play anywhere**: real multitouch controls on phones, instant restart with one key or tap
 
-> **Ready for an adventure? [▶ Play Knight of the Snack Realm now!](https://severance.lol/1/)**
+> **Ready for an adventure? [▶ Play Knight of the Snack Realm now!](https://maxims.top/snacks/)**
 
 <a name="levels"></a>
 
@@ -183,7 +183,7 @@ This is a small, self-contained game project you can explore and modify.
 
 ### 🍬 Ready to save the Snack Realm?
 
-[![Start Playing](https://img.shields.io/badge/START_PLAYING-LET'S_GO!-ff4f81?style=for-the-badge)](https://severance.lol/1/)
+[![Start Playing](https://img.shields.io/badge/START_PLAYING-LET'S_GO!-ff4f81?style=for-the-badge)](https://maxims.top/snacks/)
 
 **Made with 🍭 and Godot · Built for fun**
 
